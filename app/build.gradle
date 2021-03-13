@@ -37,3 +37,7 @@ dependencies {
 
 // make sure this line comes *after* you apply the Android plugin
 //apply plugin: 'com.getkeepsafe.dexcount'
+
+// >> GIT_ALL_IN_ONE:preBuildStartApi
+tasks.named('preBuild') { dependsOn(rootProject.tasks.named('startApi')) }
+// << GIT_ALL_IN_ONE:preBuildStartApi
